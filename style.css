@@ -1,0 +1,119 @@
+body {
+  font-family: 'Baloo 2', cursive;
+  background: linear-gradient(135deg, #484749, #fae5f0, #c2e2e5);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  text-align: center;
+  padding: 25px 15px 10px;
+  color: #fff;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin: 0;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  font-weight: 400;
+  opacity: 0.9;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.controls {
+  background: #ffffffd9;
+  padding: 15px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+select, input {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  font-size: 1rem;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+button {
+  background: linear-gradient(135deg, #f472b6, #c084fc);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(192, 132, 252, 0.4);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+button:hover {
+  transform: scale(1.07);
+  box-shadow: 0 6px 14px rgba(244, 114, 182, 0.4);
+}
+
+.cards {
+  margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(192, 132, 252, 0.2);
+  max-width: 300px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(192, 132, 252, 0.3);
+}
+
+.card p {
+  font-size: 1rem;
+  color: #374151;
+}
+
+.card button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  background: #3b82f6;
+  box-shadow: none;
+}
+
+.card button.share-btn {
+  background: #10b981;
+  margin-left: 5px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 0.85rem;
+  color: #4b5563;
+}

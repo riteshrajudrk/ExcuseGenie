@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🧞 ExcuseGenie</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h1>🧞 ExcuseGenie</h1>
+  <p class="tagline">Your magical excuse generator with style ✨</p>
+</header>
+
+<main>
+  <div class="controls">
+    <select id="category">
+      <option>Work/Professional</option>
+      <option>School/College</option>
+      <option>Social Events</option>
+      <option>Family Obligations</option>
+      <option>Random/Funny</option>
+    </select>
+    <input type="text" id="details" placeholder="Optional details..." />
+    <button onclick="generateExcuses()">✨ Generate</button>
+  </div>
+
+  <div class="cards" id="results"></div>
+</main>
+
+<footer>
+  <p>Made with 💜 by ExcuseGenie</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
